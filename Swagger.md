@@ -1,1 +1,1 @@
-[ССылка](url) на сваггер. Или файл?
+[Ссылка](https://swagger-ui-production-88e2.up.railway.app/) на сваггер. Или файл?
