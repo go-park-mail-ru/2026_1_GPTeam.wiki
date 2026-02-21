@@ -1,1 +1,8 @@
-Welcome to the 2026_1_GPTeam wiki!
+# Стек:
+## Фронт:
+JS
+
+---
+
+## Бэк:
+Golang v...
